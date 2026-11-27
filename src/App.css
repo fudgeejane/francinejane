@@ -578,6 +578,45 @@
   line-height: 1.9;
 }
 
+.about-strengths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 25px;
+  padding: 0;
+  list-style: none;
+}
+
+.about-strength {
+  position: relative;
+  display: grid;
+  gap: 3px;
+  padding-left: 17px;
+}
+
+.about-strength::before {
+  position: absolute;
+  top: 8px;
+  left: 1px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  content: '';
+}
+
+.about-strength strong {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.about-strength span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
 .accent-text {
   color: var(--accent);
 }
@@ -1345,6 +1384,10 @@ a:focus-visible {
   }
 
   .about-credentials {
+    grid-template-columns: 1fr;
+  }
+
+  .about-strengths {
     grid-template-columns: 1fr;
   }
 

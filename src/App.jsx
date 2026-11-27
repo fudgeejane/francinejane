@@ -20,9 +20,9 @@ import peerHiveImage from './assets/PeerHiv.png'
 
 const profile = {
   name: 'Francine Jane',
-  title: 'Full-Stack Web Developer',
+  title: 'Web Developer',
   intro:
-    'I’m Francine Jane, a web developer building responsive React applications and practical full-stack products for education and business.',
+    'I’m Francine Jane, a web developer who loves creating clean, responsive, and user-friendly interfaces while building solutions that make everyday tasks easier.',
   email: 'francinejane.sd@gmail.com',
   github: 'https://github.com/fudgeejane',
   linkedin: 'https://www.linkedin.com/in/francine-jane-sto-domingo-680476319/',
@@ -345,32 +345,50 @@ function SectionHeading({ number, children }) {
 }
 
 function AboutSection() {
+  const strengths = [
+    {
+      title: 'Clean Code',
+      description: 'Creating clear, reusable code that is easy to maintain and built with good practices.',
+    },
+    {
+      title: 'Problem Solver',
+      description: 'Breaking complex tasks into manageable steps and researching solutions when needed.',
+    },
+    {
+      title: 'Collaboration',
+      description: 'Exchanging ideas, communicating openly, and teaming up to reach shared goals.',
+    },
+    {
+      title: 'Adaptability & Innovation',
+      description: 'Adjusting to changing project needs and exploring tools that can improve the result.',
+    },
+  ]
+
   return (
     <section className="content-section about-section" id="about">
       <SectionHeading number="01">A little about me</SectionHeading>
       <div className="about-copy">
         <p>
           Hi! I'm <strong>Francine Jane M. Sto Domingo</strong>, a Web Developer with a degree in
-          Bachelor of Science in Computer Science. I'm passionate about building modern, responsive,
-          and user-friendly web applications. I mainly work with the MERN stack and Firebase, with a
-          strong interest in front-end development, UI/UX design, and turning creative ideas into
-          engaging digital experiences.
+          Computer Science. I build responsive web applications with the MERN stack and Firebase,
+          focusing on front-end development and thoughtful UI/UX.
         </p>
         <p>
-          I enjoy designing and implementing intuitive interfaces, creating seamless user experiences,
-          and building functional solutions that bring ideas to life. I'm always open to learning new
-          technologies and expanding my skills as a developer.
-        </p>
-        <p>
-          Throughout my academic journey, I've received several recognitions, including
-          <strong> Best in Web Development, Research Excellence Award, Digital Technology Excellence
-          Award, and Gawad Tomas Claudio Award (2026)</strong>, reflecting my dedication to technology,
-          creativity, and continuous learning.
+          I enjoy taking a project from its first idea to a polished, working experience, and I keep
+          developing my skills through each new challenge.
         </p>
       </div>
+      <ul className="about-strengths" aria-label="Professional strengths">
+        {strengths.map((strength) => (
+          <li className="about-strength" key={strength.title}>
+            <strong>{strength.title}</strong>
+            <span>{strength.description}</span>
+          </li>
+        ))}
+      </ul>
       <div className="about-note">
         <span className="note-dot" />
-        <p><strong>Have an idea in mind? Let's turn it into something amazing. Let's build something together!</strong></p>
+        <p><strong>Have an idea in mind? Let's build it together.</strong></p>
       </div>
     </section>
   )
@@ -610,10 +628,10 @@ function App({ pathname = typeof window === 'undefined' ? '/' : window.location.
     const pageUrl = `https://francinejane-jet.vercel.app${isProjectsPage ? '/projects' : '/'}`
     const title = isProjectsPage
       ? 'Projects | Francine Jane M. Sto Domingo'
-      : 'Francine Jane M. Sto Domingo | Full-Stack Web Developer'
+      : 'Francine Jane M. Sto Domingo | Web Developer'
     const description = isProjectsPage
       ? 'Explore web and desktop applications built by Francine Jane M. Sto Domingo for learning, academic operations, and student evaluation.'
-      : 'Francine Jane M. Sto Domingo is a full-stack web developer building responsive web applications with React, Node.js, and Firebase.'
+      : 'Francine Jane M. Sto Domingo is a web developer building responsive web applications with React, Node.js, and Firebase.'
 
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', pageUrl)
     document.querySelector('meta[name="description"]')?.setAttribute('content', description)
