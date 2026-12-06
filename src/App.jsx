@@ -3,6 +3,7 @@ import {
   LuArrowLeft,
   LuArrowRight,
   LuArrowUpRight,
+  LuFileText,
   LuGamepad2,
   LuGithub,
   LuHeart,
@@ -17,6 +18,8 @@ import apploraImage from './assets/Applora.png'
 import reviewHubImage from './assets/ReviewHub.png'
 import facultyManagementImage from './assets/FacultyManagemenSystem.png'
 import peerHiveImage from './assets/PeerHiv.png'
+import finoteImage from './assets/Finote.png'
+import resumePdf from './assets/FrancineJane_Resume.pdf'
 
 const profile = {
   name: 'Francine Jane',
@@ -38,12 +41,12 @@ const navigation = [
 
 const experiences = [
   {
-    period: 'Nov 2024 – Present',
-    role: 'Freelance & Commission Software Developer',
-    organization: 'Independent',
+    period: 'Jul 2024 – Nov 2024',
+    role: 'Software Developer Fellowship',
+    organization: 'Headstarter AI',
     description:
-      'Help students develop systems for their research projects and review their research. Work with them to understand project requirements, build and refine system features, and provide support as their projects progress.',
-    tags: ['Client collaboration', 'Software development', 'Maintenance'],
+      'Collaborated with international engineering teams to design, build, and deploy AI-powered applications, contributing to architecture, feature development, and AI model integration in an Agile workflow.',
+    tags: ['AI Applications', 'Agile', 'Cross-functional Teams'],
   },
   {
     period: 'Jun 2025 – Apr 2026',
@@ -109,30 +112,42 @@ const toolGroups = [
 const projects = [
   {
     number: '01',
+    name: 'Finote',
+    system:
+      'A centralized study platform that helps students improve their learning.',
+    solutions:
+      'Offers flashcards, focus sessions, matching-type quizzes, Recall Rush, mock exams, and Finnie, an AI chatbot assistant, to help students review lessons and prepare for exams.',
+    tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Groq AI', 'JWT'],
+    image: finoteImage,
+    imageAlt: 'Screenshot of Finote, a smart study companion for notes and learning tools.',
+    demoUrl: 'https://finote-roan.vercel.app/',
+  },
+  {
+    number: '02',
     name: 'Applora',
     system:
       'A centralized job application tracking system that helps users organize and monitor applications in one place. It features an ATS resume analyzer and an AI-powered assistant chatbot.',
     solutions:
       'Evaluates resume compatibility and guides users throughout the job application process.',
-    tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'JWT'],
+    tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Gemini AI', 'JWT'],
     image: apploraImage,
     imageAlt: 'Screenshot of Applora, an application-tracking system with AI resume analysis.',
     demoUrl: 'https://applora-seven.vercel.app/',
   },
   {
-    number: '02',
+    number: '03',
     name: 'ReviewHub',
     system:
       'An online review platform that gives students centralized access to review materials and resources for board examinations.',
     solutions:
       'Provides an organized learning environment, makes study materials more accessible, and simplifies exam preparation.',
-    tags: ['React.js', 'Firebase', 'Responsive UI/UX'],
+    tags: ['React.js', 'Firebase', 'ZEGOCLOUD', 'Gemini AI'],
     image: reviewHubImage,
     imageAlt: 'Screenshot of ReviewHub, an online board-exam review platform.',
     demoUrl: 'https://crim-edge.vercel.app/',
   },
   {
-    number: '03',
+    number: '04',
     name: 'Faculty Management System',
     system:
       'A desktop application for managing schedules, curricula, student records, grades, and payables in one system.',
@@ -143,7 +158,7 @@ const projects = [
     imageAlt: 'Screenshot of a faculty management app for schedules, curricula, and payables.',
   },
   {
-    number: '04',
+    number: '05',
     name: 'PeerHive',
     system:
       'A centralized student evaluation system connecting students, evaluators, and administrators.',
@@ -167,6 +182,9 @@ function SocialLinks({ onGameClick }) {
       </a>
       <a href={`mailto:${profile.email}`} aria-label="Email">
         <LuMail aria-hidden="true" size={18} />
+      </a>
+      <a href={resumePdf} aria-label="View resume" target="_blank" rel="noreferrer">
+        <LuFileText aria-hidden="true" size={18} />
       </a>
       <button className="game-launch" type="button" aria-label="Open technology word game" onClick={onGameClick}>
         <LuGamepad2 aria-hidden="true" size={17} />
@@ -375,7 +393,9 @@ function AboutSection() {
         </p>
         <p>
           I enjoy taking a project from its first idea to a polished, working experience, and I keep
-          developing my skills through each new challenge.
+          developing my skills through each new challenge. I also use AI to work more efficiently,
+          explore ideas, and support my development process. I’m willing to adapt to changing
+          requirements and learn new approaches as projects evolve.
         </p>
       </div>
       <ul className="about-strengths" aria-label="Professional strengths">
