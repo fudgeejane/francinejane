@@ -1,11 +1,17 @@
 import { StrictMode } from 'react'
-import { hydrateRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 
-hydrateRoot(
-  document.getElementById('root'),
+const rootElement = document.getElementById('root')
+const app = (
   <StrictMode>
     <App />
-  </StrictMode>,
+  </StrictMode>
 )
+
+if (import.meta.env.DEV) {
+  createRoot(rootElement).render(app)
+} else {
+  hydrateRoot(rootElement, app)
+}

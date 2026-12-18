@@ -10,7 +10,6 @@ import {
   LuLinkedin,
   LuMail,
   LuRotateCcw,
-  LuSparkles,
   LuX,
 } from 'react-icons/lu'
 import './App.css'
@@ -19,7 +18,8 @@ import reviewHubImage from './assets/ReviewHub.png'
 import facultyManagementImage from './assets/FacultyManagemenSystem.png'
 import peerHiveImage from './assets/PeerHiv.png'
 import finoteImage from './assets/Finote.png'
-import resumePdf from './assets/FrancineJane_Resume.pdf'
+import tccFeudImage from './assets/TccFeud.png'
+import tongitsTambayan from './assets/tongits.png'
 
 const profile = {
   name: 'Francine Jane',
@@ -29,6 +29,7 @@ const profile = {
   email: 'francinejane.sd@gmail.com',
   github: 'https://github.com/fudgeejane',
   linkedin: 'https://www.linkedin.com/in/francine-jane-sto-domingo-680476319/',
+  resume: 'https://drive.google.com/drive/my-drive',
 }
 
 const navigation = [
@@ -36,7 +37,6 @@ const navigation = [
   { id: 'experience', label: 'Experience' },
   { id: 'projects', label: 'Projects' },
   { id: 'tools', label: 'Tools' },
-  { id: 'blogs', label: 'Blogs' },
 ]
 
 const experiences = [
@@ -57,8 +57,6 @@ const experiences = [
     tags: ['React', 'Electron', 'Firebase'],
   },
 ]
-
-const articles = []
 
 const hangmanWords = [
   'DATABASE',
@@ -111,63 +109,65 @@ const toolGroups = [
 
 const projects = [
   {
-    number: '01',
     name: 'Finote',
-    system:
-      'A centralized study platform that helps students improve their learning.',
-    solutions:
-      'Offers flashcards, focus sessions, matching-type quizzes, Recall Rush, mock exams, and Finnie, an AI chatbot assistant, to help students review lessons and prepare for exams.',
-    tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Groq AI', 'JWT'],
     image: finoteImage,
-    imageAlt: 'Screenshot of Finote, a smart study companion for notes and learning tools.',
+    imageAlt: 'Screenshot of Finote, a smart study companion.',
+    description:
+      'A centralized study platform that helps students improve their learning. Offers flashcards, focus sessions, matching-type quizzes, Recall Rush, mock exams, and Finnie, an AI chatbot assistant, to help students review lessons and prepare for exams.',
+    tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Groq AI', 'JWT'],
     demoUrl: 'https://finote-roan.vercel.app/',
   },
   {
-    number: '02',
     name: 'Applora',
-    system:
-      'A centralized job application tracking system that helps users organize and monitor applications in one place. It features an ATS resume analyzer and an AI-powered assistant chatbot.',
-    solutions:
-      'Evaluates resume compatibility and guides users throughout the job application process.',
-    tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Gemini AI', 'JWT'],
     image: apploraImage,
-    imageAlt: 'Screenshot of Applora, an application-tracking system with AI resume analysis.',
+    imageAlt: 'Screenshot of Applora, a job application tracker.',
+    description:
+      'A centralized job application tracking system that helps users organize and monitor applications in one place. It features an ATS resume analyzer and an AI-powered assistant chatbot that evaluates resume compatibility and guides users throughout the job application process.',
+    tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Gemini AI', 'JWT'],
     demoUrl: 'https://applora-seven.vercel.app/',
   },
   {
-    number: '03',
     name: 'ReviewHub',
-    system:
-      'An online review platform that gives students centralized access to review materials and resources for board examinations.',
-    solutions:
-      'Provides an organized learning environment, makes study materials more accessible, and simplifies exam preparation.',
-    tags: ['React.js', 'Firebase', 'ZEGOCLOUD', 'Gemini AI'],
     image: reviewHubImage,
-    imageAlt: 'Screenshot of ReviewHub, an online board-exam review platform.',
+    imageAlt: 'Screenshot of ReviewHub, a board-exam review platform.',
+    description:
+      'An online review platform that gives students centralized access to review materials and resources for board examinations, providing an organized learning environment that simplifies exam preparation.',
+    tags: ['React.js', 'Firebase', 'ZEGOCLOUD', 'Gemini AI'],
     demoUrl: 'https://crim-edge.vercel.app/',
   },
   {
-    number: '04',
     name: 'Faculty Management System',
-    system:
-      'A desktop application for managing schedules, curricula, student records, grades, and payables in one system.',
-    solutions:
-      'Reduces manual administrative tasks, improves data organization, and makes academic processes more efficient.',
-    tags: ['React.js', 'Electron', 'Firebase'],
     image: facultyManagementImage,
-    imageAlt: 'Screenshot of a faculty management app for schedules, curricula, and payables.',
+    imageAlt: 'Screenshot of the Faculty Management System.',
+    description:
+      'A desktop application for managing schedules, curricula, student records, grades, and payables in one system. It automatically calculates configurable faculty payables, checks course assignments for subject-time and room conflicts, and organizes enrollment records by active and inactive students, with past students kept in an archive.',
+    tags: ['React.js', 'Electron', 'Firebase'],
   },
   {
-    number: '05',
     name: 'PeerHive',
-    system:
-      'A centralized student evaluation system connecting students, evaluators, and administrators.',
-    solutions:
-      'Automates evaluation submissions, enables real-time data updates, and reduces manual coordination and record management.',
-    tags: ['React', 'Vite', 'Node.js', 'Firebase'],
     image: peerHiveImage,
-    imageAlt: 'Screenshot of PeerHive, a platform for peer evaluations.',
+    imageAlt: 'Screenshot of PeerHive, a peer evaluation platform.',
+    description:
+      'A centralized evaluation system for peer-to-peer, self, and student-to-professor assessments. It automates evaluation workflows and lets administrators configure scoring for each assessment type.',
+    tags: ['React', 'Vite', 'Node.js', 'Firebase'],
     demoUrl: 'https://tcc-evaluation.web.app/',
+  },
+  {
+    name: 'TCC Feud',
+    image: tccFeudImage,
+    imageAlt: 'Screenshot of TCC Feud, a desktop game.',
+    description:
+      'A desktop app created for students and faculty to play a fun, interactive game of Family Feud. Built as a lighthearted anniversary activity that brings the university community together through friendly competition and play.',
+    tags: ['Python', 'PySide6', 'JSON'],
+  },
+  {
+    name: 'Tongits Tambayan',
+    description:
+      'A just-for-fun online Tongits card game, built as a side project using JavaScript and Express.',
+    image: tongitsTambayan,
+    imageAlt: 'Screenshot of Tongits Tambayan, an online card game.',
+    tags: ['JavaScript', 'Express.js'],
+    demoUrl: 'https://tongits-tambayan.vercel.app/',
   },
 ]
 
@@ -183,9 +183,7 @@ function SocialLinks({ onGameClick }) {
       <a href={`mailto:${profile.email}`} aria-label="Email">
         <LuMail aria-hidden="true" size={18} />
       </a>
-      <a href={resumePdf} aria-label="View resume" target="_blank" rel="noreferrer">
-        <LuFileText aria-hidden="true" size={18} />
-      </a>
+ 
       <button className="game-launch" type="button" aria-label="Open technology word game" onClick={onGameClick}>
         <LuGamepad2 aria-hidden="true" size={17} />
       </button>
@@ -193,7 +191,7 @@ function SocialLinks({ onGameClick }) {
   )
 }
 
-function Sidebar({ activeSection, isProjectsPage, onGameClick }) {
+function Sidebar({ activeSection, isProjectsPage, onGameClick, onNavigate }) {
   return (
     <aside className="sidebar">
       <div className="sidebar-inner">
@@ -201,9 +199,11 @@ function Sidebar({ activeSection, isProjectsPage, onGameClick }) {
        
           <div className="intro-copy">
             <p className="eyebrow">Hello, I’m</p>
+            <span className="availability-badge"><span aria-hidden="true" /> Open to opportunities</span>
             <h1>{profile.name}</h1>
             <h2>{profile.title}</h2>
             <p className="intro-description">{profile.intro}</p>
+           
           </div>
         </header>
 
@@ -216,6 +216,7 @@ function Sidebar({ activeSection, isProjectsPage, onGameClick }) {
                 href={href}
                 key={item.id}
                 aria-current={!isProjectsPage && activeSection === item.id ? 'location' : undefined}
+                onClick={isProjectsPage ? undefined : (event) => onNavigate(event, item.id)}
               >
                 <span className="nav-index">0{index + 1}</span>
                 <span className="nav-rule" />
@@ -462,32 +463,39 @@ function ToolsSection() {
   )
 }
 
-function ProjectVisual({ project }) {
-  return (
-    <div className="project-visual">
-      <img
-        className="project-image"
-        src={project.image}
-        alt={project.imageAlt}
-        width="1200"
-        height="675"
-        loading="lazy"
-      />
-    </div>
+function ProjectCard({ project }) {
+  const hasImage = Boolean(project.image)
+  const visual = hasImage && (
+    <img
+      className="project-image"
+      src={project.image}
+      alt={project.imageAlt}
+      width="1200"
+      height="750"
+      loading="lazy"
+    />
   )
-}
 
-function ProjectCard({ project, featured = true }) {
   return (
-    <article className="project-card">
-      <ProjectVisual project={project} />
+    <article className={`project-card ${hasImage ? '' : 'no-image'}`}>
+      {hasImage && (
+        project.demoUrl ? (
+          <a
+            className="project-visual"
+            href={project.demoUrl}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`Open ${project.name} live demo`}
+          >
+            {visual}
+          </a>
+        ) : (
+          <div className="project-visual">{visual}</div>
+        )
+      )}
       <div className="project-card-body">
-        <div className="project-meta"><span>{featured ? 'FEATURED PROJECT' : 'PROJECT'}</span><span>{project.number}</span></div>
         <h3>{project.name}</h3>
-        <p>
-          {project.system}{' '}
-          {project.solutions}
-        </p>
+        <p>{project.description}</p>
         <div className="tag-list" aria-label={`${project.name} technologies`}>
           {project.tags.map((tag) => <span className="tag" key={tag}>{tag}</span>)}
         </div>
@@ -495,12 +503,12 @@ function ProjectCard({ project, featured = true }) {
           <div className="project-links">
             {project.repositoryUrl && (
               <a href={project.repositoryUrl} target="_blank" rel="noreferrer">
-                {project.name} source code <LuArrowUpRight aria-hidden="true" size={15} />
+                Source code <LuArrowUpRight aria-hidden="true" size={15} />
               </a>
             )}
             {project.demoUrl && (
               <a href={project.demoUrl} target="_blank" rel="noreferrer">
-                {project.name} live demo <LuArrowUpRight aria-hidden="true" size={15} />
+                View <LuArrowUpRight aria-hidden="true" size={15} />
               </a>
             )}
           </div>
@@ -518,47 +526,11 @@ function ProjectsSection() {
         Showcasing the projects I've worked on and the solutions I've built.
       </p>
       <div className="projects-list">
-        {projects.slice(0, 3).map((project) => <ProjectCard project={project} key={project.number} />)}
+        {projects.slice(0, 3).map((project) => <ProjectCard project={project} key={project.name} />)}
       </div>
       <a className="text-link view-all-link" href="/projects">
         View all projects <LuArrowRight aria-hidden="true" size={17} />
       </a>
-    </section>
-  )
-}
-
-function BlogsSection() {
-  return (
-    <section className="content-section blogs-section" id="blogs">
-      <SectionHeading number="05">Blogs</SectionHeading>
-      <p className="section-lead">
-        A space for the things I learn, the ideas I’m exploring, and the occasional useful discovery.
-      </p>
-      {articles.length > 0 ? (
-        <div className="article-list">
-          {articles.map((article) => (
-            <article className="article-card" key={article.title}>
-              <span className="article-date">{article.date}</span>
-              <div>
-                <h3>{article.title}</h3>
-                <p>{article.description}</p>
-                <div className="tag-list">
-                  {article.tags.map((tag) => <span className="tag" key={tag}>{tag}</span>)}
-                </div>
-              </div>
-              <a className="text-link" href={article.url}>Read article <LuArrowUpRight aria-hidden="true" size={15} /></a>
-            </article>
-          ))}
-        </div>
-      ) : (
-        <div className="empty-articles">
-          <span className="empty-mark" aria-hidden="true"><LuSparkles size={19} /></span>
-          <div>
-            <h3>Stories are taking shape.</h3>
-            <p>There are no published articles just yet. Check back soon for notes from my learning journey.</p>
-          </div>
-        </div>
-      )}
     </section>
   )
 }
@@ -579,10 +551,10 @@ function ProjectsPage() {
       <p className="eyebrow">A closer look at my work</p>
       <h2 className="page-title">All projects<span className="accent-text">.</span></h2>
       <p className="page-intro">
-        Software built to support learning, academic operations, and better evaluation workflows.
+        Software built for learning, academic operations, smarter evaluation, and a little entertainment too.
       </p>
       <div className="projects-list all-projects-list">
-        {projects.map((project) => <ProjectCard project={project} featured={false} key={project.number} />)}
+        {projects.map((project) => <ProjectCard project={project} key={project.name} />)}
       </div>
       <Footer />
     </div>
@@ -665,6 +637,16 @@ function App({ pathname = typeof window === 'undefined' ? '/' : window.location.
   useEffect(() => {
     if (isProjectsPage) return undefined
 
+    const hashId = window.location.hash.slice(1)
+    if (navigation.some(({ id }) => id === hashId)) {
+      window.requestAnimationFrame(() => {
+        document.getElementById(hashId)?.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start',
+        })
+      })
+    }
+
     const scrollContainer = document.querySelector('.main-scroll')
     const desktop = window.matchMedia('(min-width: 861px)')
     const sections = navigation
@@ -705,7 +687,25 @@ function App({ pathname = typeof window === 'undefined' ? '/' : window.location.
 
   function handleNavigation(event, id) {
     event.preventDefault()
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    const target = document.getElementById(id)
+    if (!target) return
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const behavior = reducedMotion ? 'auto' : 'smooth'
+    const desktop = window.matchMedia('(min-width: 861px)').matches
+
+    if (desktop) {
+      const scrollContainer = document.querySelector('.main-scroll')
+      const targetTop = target.getBoundingClientRect().top - scrollContainer.getBoundingClientRect().top
+      scrollContainer.scrollTo({
+        top: scrollContainer.scrollTop + targetTop - 38,
+        behavior,
+      })
+    } else {
+      target.scrollIntoView({ behavior, block: 'start' })
+    }
+
+    window.history.replaceState(null, '', `#${id}`)
     setActiveSection(id)
   }
 
@@ -716,6 +716,7 @@ function App({ pathname = typeof window === 'undefined' ? '/' : window.location.
         activeSection={activeSection}
         isProjectsPage={isProjectsPage}
         onGameClick={() => setIsGameOpen(true)}
+        onNavigate={handleNavigation}
       />
       <nav className="mobile-nav" aria-label="Section navigation">
         {navigation.map((item) => (
@@ -738,7 +739,6 @@ function App({ pathname = typeof window === 'undefined' ? '/' : window.location.
             <ExperienceSection />
             <ProjectsSection />
             <ToolsSection />
-            <BlogsSection />
             <Footer />
           </div>
         )}
