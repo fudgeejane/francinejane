@@ -20,6 +20,7 @@ import peerHiveImage from './assets/PeerHiv.png'
 import finoteImage from './assets/Finote.png'
 import tccFeudImage from './assets/TccFeud.png'
 import tongitsTambayan from './assets/tongits.png'
+import studyNestImage from './assets/StudyNesst.png'
 
 const profile = {
   name: 'Francine Jane',
@@ -151,6 +152,14 @@ const projects = [
       'A centralized evaluation system for peer-to-peer, self, and student-to-professor assessments. It automates evaluation workflows and lets administrators configure scoring for each assessment type.',
     tags: ['React', 'Vite', 'Node.js', 'Firebase'],
     demoUrl: 'https://tcc-evaluation.web.app/',
+  },
+  {
+    name: 'StudyNest',
+    image: studyNestImage,
+    imageAlt: 'Screenshot of StudyNest, a student note-sharing platform.',
+    description:
+      'A student platform for sharing and discovering study notes. Students can upload and browse notes in PDF, TXT, DOCX, and PPT formats, then discuss the material with classmates through comments.',
+    tags: ['React.js', 'Firebase', 'JWT'],
   },
   {
     name: 'TCC Feud',
